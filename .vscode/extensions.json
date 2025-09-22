@@ -1,0 +1,31 @@
+{
+  "recommendations": [
+    "albert.TabOut",
+    "bufbuild.vscode-buf",
+    "DotJoshJohnson.xml",
+    "EditorConfig.EditorConfig",
+    "formulahendry.auto-close-tag",
+    "humao.rest-client",
+    "ms-azuretools.vscode-containers",
+    "ms-vscode.js-debug-companion",
+    "ms-vscode.js-debug",
+    "ms-vscode.vscode-js-profile-table",
+    "mtxr.sqltools",
+    "mtxr.sqltools-driver-pg",
+    "redhat.java",
+    "redhat.vscode-yaml",
+    "VisualStudioExptTeam.intellicode-api-usage-examples",
+    "VisualStudioExptTeam.vscodeintellicode",
+    "vmware.vscode-boot-dev-pack",
+    "vmware.vscode-spring-boot",
+    "vscjava.vscode-gradle",
+    "vscjava.vscode-java-debug",
+    "vscjava.vscode-java-dependency",
+    "vscjava.vscode-java-pack",
+    "vscjava.vscode-java-test",
+    "vscjava.vscode-maven",
+    "vscjava.vscode-spring-boot-dashboard",
+    "vscjava.vscode-spring-initializr",
+    "zxh404.vscode-proto3"
+  ]
+}

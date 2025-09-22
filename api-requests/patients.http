@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:4000
+@contentType = application/json
+
+###
+
+GET {{baseUrl}}/patients
+
+###
+
+POST {{baseUrl}}/patients
+Content-Type: {{contentType}}
+
+{
+  "name": "John Doe",
+  "email": "john.wick@email.com",
+  "address": "123 main street",
+  "dateOfBirth": "1995-09-09",
+  "registeredDate": "2024-11-28"
+}
+
+###
+
+@patientId = dc0eef98-3713-4023-8d15-32d7f9d3776a
+PUT {{baseUrl}}/patients/{{{{patientId}}}}
+Content-Type: {{contentType}}
+
+{
+  "name": "John Wick",
+  "address": "123 main street",
+  "dateOfBirth": "1995-09-09",
+  "email": "john.wick@is-on.com",
+  "registeredDate": "2024-11-28"
+
+}
+
+
+###
+
+@patientId = dc0eef98-3713-4023-8d15-32d7f9d3776a
+DELETE {{baseUrl}}/patients/{{{{patientId}}}}

@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "billing-service",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/billing-service",
+      "console": "internalConsole",
+      "mainClass": "com.pm.billing_service.App",
+    },
+    {
+      "type": "java",
+      "name": "patient-service",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/patient-service",
+      "console": "internalConsole",
+      "mainClass": "com.pm.patient_service.App",
+    },
+    {
+      "type": "java",
+      "name": "patient-service(docker)",
+      "request": "attach",
+      "hostName": "localhost",
+      "port": 5005,
+      "preLaunchTask": "docker-run-patient-service",
+      "postDebugTask": "docker-stop-patient-service"
+    }
+  ]
+}

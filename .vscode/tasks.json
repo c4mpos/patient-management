@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "docker-run-patient-service",
+      "type": "shell",
+      "command": "./run-docker.sh",
+      "options": {
+        "cwd": "${workspaceFolder}/patient-service"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "docker-stop-patient-service",
+      "type": "shell",
+      "command": "./stop-docker.sh",
+      "options": {
+        "cwd": "${workspaceFolder}/patient-service"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
