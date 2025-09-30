@@ -1,17 +1,18 @@
 {
-    "java.configuration.updateBuildConfiguration": "automatic",
-    "java.compile.nullAnalysis.mode": "automatic",
-    "java.dependency.packagePresentation": "hierarchical",
-    "sqltools.connections": [
-        {
-            "ssh": "Disabled",
-            "previewLimit": 50,
-            "server": "localhost",
-            "port": 5432,
-            "driver": "PostgreSQL",
-            "name": "patient",
-            "database": "db",
-            "username": "admin_user"
-        }
-    ]
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.dependency.packagePresentation": "hierarchical",
+  // "java.autobuild.enabled": false,
+  "sqltools.connections": [
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "patient",
+      "database": "db",
+      "username": "admin_user"
+    }
+  ]
 }

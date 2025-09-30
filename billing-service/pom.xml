@@ -97,6 +97,7 @@
           <pluginId>grpc-java</pluginId>
           <pluginArtifact>io.grpc:protoc-gen-grpc-java:1.68.1:exe:${os.detected.classifier}</pluginArtifact>
         </configuration>
+
         <executions>
           <execution>
             <goals>
@@ -105,6 +106,7 @@
             </goals>
           </execution>
         </executions>
+
       </plugin>
     </plugins>
   </build>

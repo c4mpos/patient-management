@@ -1,0 +1,10 @@
+@baseUrl = localhost:9001
+@contentType = application/json
+
+GRPC {{baseUrl}}/BillingService/CreateBillingAccount
+
+{
+  "patientId": "12333",
+  "name": "John Wick",
+  "email": "john.wick@mail.com"
+}

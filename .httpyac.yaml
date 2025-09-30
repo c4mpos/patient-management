@@ -1,0 +1,5 @@
+proto:
+  includeDirs:
+    - billing-service/src/main/proto
+  files:
+    - billing-service/src/main/proto/billing_service.proto
